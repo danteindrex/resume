@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sougen.co Exact Font Faces */
+@font-face {
+  font-family: 'Akrobat';
+  src: url('/fonts/Akrobat-Regular.woff2') format('woff2'),
+       url('/fonts/Akrobat-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akrobat';
+  src: url('/fonts/Akrobat-ExtraBold.woff2') format('woff2'),
+       url('/fonts/Akrobat-ExtraBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Sougen.co Exact Base Styles */
+:root {
+  --app-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #242424;
+  background-color: #ffffff;
+  -webkit-overflow-scrolling: touch;
+  font-family: 'Open Sans', 'Noto Sans', 'Noto Sans JP', 'Helvetica', 'Arial', sans-serif;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  margin: 0;
+}
+
+html, body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Sougen.co Selection Styles */
+::-moz-selection {
+  color: #000000;
+  background: #16ebeb;
+}
+
+::selection {
+  color: #000000;
+  background: #16ebeb;
+}
+
+/* Sougen.co Typography Classes */
+h1, h2 {
+  font-size: 50px;
+  line-height: 52px;
+  letter-spacing: 0.205em;
+  font-weight: 400;
+  font-family: 'Rubik', 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+h3 {
+  font-size: 23px;
+  line-height: 125%;
+  letter-spacing: 0.16em;
+  font-weight: 400;
+  font-family: 'Rubik', 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+h4 {
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+  font-family: 'Rubik', 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+h5 {
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+h6 {
+  font-size: 12px;
+  line-height: 16px;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  letter-spacing: 0.07em;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+p.sml {
+  color: #000000;
+  font-size: 12px;
+  line-height: 19px;
+  letter-spacing: 0.07em;
+}
+
+p.subtitle {
+  font-size: 12px;
+  line-height: 19px;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+}
+
+p.xs {
+  font-weight: 600;
+  font-size: 9px;
+  line-height: 14px;
+  letter-spacing: 0.03em;
+  color: #242424;
+}
+
+/* Font Family Utility Classes */
+.rubik {
+  font-family: 'Rubik', 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+}
+
+.akrobat {
+  font-family: 'Akrobat', 'Rubik', 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+}
+
+/* Canvas and 3D Elements */
+canvas {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+/* Loading Animation */
+@keyframes float {
+  0% { transform: translateZ(0); }
+  50% { transform: translate3d(0, -20px, 0); }
+  100% { transform: translateZ(0); }
+}
+
+@keyframes logoFadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes progressFadeIn {
+  to { opacity: 1; }
+}
+
+/* Safe Area Support */
+@supports (padding: max(0px)) {
+  body, footer, header {
+    padding-left: min(0vmin, env(safe-area-inset-left));
+    padding-right: min(0vmin, env(safe-area-inset-right));
+  }
+}
+
+/* Responsive Typography */
+@media (max-width: 600px) {
+  h1, h2 {
+    font-size: 40px;
+    line-height: 42px;
+  }
+  
+  h3 {
+    font-size: 20px;
+  }
+  
+  p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  h1, h2 {
+    font-size: 32px;
+    line-height: 34px;
+  }
+  
+  p {
+    font-size: 12px;
+  }
+}
+
+/* Sougen.co Loading System */
+.sc-df9972ce-0.ethdOb {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.sc-df9972ce-1.bWZVvJ {
+  margin-bottom: 2rem;
+  animation: logoFadeIn 1s ease-out 0.5s forwards;
+  opacity: 0;
+}
+
+.sc-df9972ce-2.csldHG.loadProgBar {
+  width: 200px;
+  height: 2px;
+  background-color: #e5e7eb;
+  border-radius: 2px;
+  overflow: hidden;
+  animation: progressFadeIn 0.5s ease-out 1s forwards;
+  opacity: 0;
+}
+
+.sc-df9972ce-3.eccpQd {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #34d399);
+  transform-origin: left;
+  transition: transform 0.1s ease-out;
+}

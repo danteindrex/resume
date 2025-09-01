@@ -1,0 +1,12 @@
+HTTrack3.49-5 launched on Mon, 01 Sep 2025 14:31:38 at http://https://sougen.co/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/*
+(webhttrack -q -%i -w http://https://sougen.co/ -O "/home/lambda/websites/protfolio" -n -%P -N0 -s2 -p7 -D -a -K0 -c4 -%k -A100000 -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -%s -%u )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:32:05	Error: 	"Not Found" (404) at link https://sougen.co/startup.png (from https://sougen.co/)
+
+HTTrack Website Copier/3.49-5 mirror complete in 31 seconds : 28 links scanned, 39 files written (5206040 bytes overall) [1782527 bytes received at 57500 bytes/sec], 2032591 bytes transferred using HTTP compression in 15 files, ratio 30%
+(1 errors, 0 warnings, 0 messages)
